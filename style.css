@@ -1,0 +1,355 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#333;
+    line-height:1.6;
+}
+
+/* TOP BAR */
+
+.top-bar{
+    background:#0d6efd;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo h2{
+    color:#0d6efd;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#0d6efd;
+}
+
+/* HERO */
+
+.hero{
+    width:100%;
+    background:#fff;
+    text-align:center;
+}
+
+.hero-banner{
+    width:100%;
+    max-width:1200px;
+    height:auto;
+    display:block;
+    margin:auto;
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about h2{
+    color:#0d6efd;
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:50px;
+    margin-top:20px;
+    font-weight:600;
+}
+
+/* PACKAGES */
+
+.packages{
+    padding:80px 10%;
+    background:#f8f9fa;
+}
+
+.packages h2{
+    text-align:center;
+    color:#0d6efd;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.package-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+
+.card a{
+    display:block;
+    margin:15px;
+    text-align:center;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+    border-radius:8px;
+}
+
+/* FLEET */
+
+.fleet{
+    padding:80px 10%;
+}
+
+.fleet h2{
+    text-align:center;
+    color:#0d6efd;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.fleet-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.vehicle{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.vehicle img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.vehicle h3{
+    text-align:center;
+    padding:15px;
+}
+
+/* OUTSTATION */
+
+.outstation{
+    padding:80px 10%;
+    background:#f8f9fa;
+    text-align:center;
+}
+
+.outstation h2{
+    color:#0d6efd;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.outstation-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.outstation-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+
+.gallery{
+    padding:80px 10%;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#0d6efd;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.contact h2{
+    color:#0d6efd;
+    font-size:38px;
+    margin-bottom:25px;
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    z-index:999;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav ul li{
+        margin:8px;
+    }
+
+    .logo img{
+        width:55px;
+        height:55px;
+    }
+
+    .logo h2{
+        font-size:22px;
+    }
+
+    .top-bar{
+        font-size:12px;
+    }
+
+    .about h2,
+    .packages h2,
+    .fleet h2,
+    .gallery h2,
+    .contact h2,
+    .outstation h2{
+        font-size:30px;
+    }
+}
